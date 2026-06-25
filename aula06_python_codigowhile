@@ -1,0 +1,26 @@
+# Usando for com range()
+print("--- CONTAGEM REGRESSIVA (FOR) ---")
+
+# O range(5, 0, -1) conta de 5 até 1, diminuindo 1 por vez
+for numero in range(5, 0, -1):
+    print("Faltam", numero, "segundos!")
+    print("Fogo!\n")
+
+# Exemplo 2: while com break
+print("--- Sistema de senha (WHILE) ---")
+
+while True:
+    senha = input("Digite sua senha: ")
+
+    if senha == "120320071562":
+        print("Acesso liberado! Divirta-se")
+        break  # interrompe o loop
+
+    elif senha == "Sair":
+        print("Encerrando...")
+        break
+
+    else:
+        print("Senha incorreta.\n")
+
+print("Fechando")
